@@ -1,0 +1,161 @@
+<div class="dashboard-page">
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+
+<div class="logo">
+
+🌸 Todo App
+
+</div>
+
+
+
+
+<ul class="nav-links">
+
+
+<li>
+
+<a (click)="homeLogin()">
+
+Home
+
+</a>
+
+</li>
+
+
+
+
+<li class="dropdown">
+
+
+<a>
+
+Task ▾
+
+</a>
+
+
+
+<div class="dropdown-menu">
+
+
+<a (click)="goAddTask()">
+
+➕ Add Task
+
+</a>
+
+
+
+<a (click)="viewTasks()">
+
+📋 View Task
+
+</a>
+
+
+
+</div>
+
+
+</li>
+
+
+
+
+<li>
+
+<a (click)="logout()">
+
+Logout
+
+</a>
+
+</li>
+
+
+
+</ul>
+
+
+</nav>
+
+
+
+
+
+
+
+<!-- CARDS -->
+
+<div class="stats">
+
+
+
+<div class="stat-card">
+
+<h1>{{totalCount}}</h1>
+
+<p>Total Tasks</p>
+
+
+</div>
+
+
+
+
+
+<div class="stat-card">
+
+<h1>{{completedCount}}</h1>
+
+<p>Completed</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="stat-card">
+
+<h1>{{inProgressCount}}</h1>
+
+<p>In Progress</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="stat-card">
+
+<h1>{{pendingCount}}</h1>
+
+<p>Pending</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+</div>

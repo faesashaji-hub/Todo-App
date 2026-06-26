@@ -1,0 +1,57 @@
+<h2>Add Task</h2>
+
+<input type="text" placeholder="Title" [(ngModel)]="task.title">
+
+<br><br>
+
+<textarea placeholder="Description"
+[(ngModel)]="task.description"></textarea>
+
+<br><br>
+
+<input type="date" [(ngModel)]="task.due_date">
+
+<br><br>
+
+<select [(ngModel)]="task.priority">
+  <option>Low</option>
+  <option>Medium</option>
+  <option>High</option>
+</select>
+
+<br><br>
+
+<button (click)="addTask()">
+  Add Task
+</button>
+
+<hr>
+
+<h2>Task List</h2>
+
+<table border="1">
+
+<tr>
+  <th>ID</th>
+  <th>Title</th>
+  <th>Description</th>
+  <th>Priority</th>
+  <th>Action</th>
+</tr>
+
+<tr *ngFor="let t of tasks">
+
+  <td>{{t.id}}</td>
+  <td>{{t.title}}</td>
+  <td>{{t.description}}</td>
+  <td>{{t.priority}}</td>
+
+  <td>
+    <button (click)="deleteTask(t.id)">
+      Delete
+    </button>
+  </td>
+
+</tr>
+
+</table>
